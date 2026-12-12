@@ -1,0 +1,13 @@
+[Unit]
+Description=Montpret Python App
+After=network.target
+
+[Service]
+User=jmos0905
+WorkingDirectory=/home/jmos0905/montpret_app
+ExecStart=/home/jmos0905/services/montpret_app/app.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Cloudflared tunnel for localhost:5000
+After=network.target
+
+[Service]
+User=jmos0905
+ExecStart=/home/jmos0905/services/cloudflared/cloudflared.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
